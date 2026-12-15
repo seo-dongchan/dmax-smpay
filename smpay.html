@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SMPay와의 접점 | DMAX 알아보기</title>
+    <meta name="description" content="DMAX의 빈 곳 중 광고비 결제 서비스 SMPay가 메울 수 있는 부분을 정리한 페이지" />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="inner">
+        <a class="site-title" href="./">DMAX 알아보기</a>
+        <nav class="site-nav" aria-label="목차">
+          <a href="./">1. DMAX란?</a>
+          <a href="features.html">2. 기능</a>
+          <a href="gaps.html">3. 부족한 점</a>
+          <a href="smpay.html" aria-current="page">4. SMPay와의 접점</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <p class="eyebrow">4. SMPay와의 접점</p>
+      <h1>SMPay는 DMAX가 비워 둔 "돈의 흐름"을 메울 수 있습니다</h1>
+
+      <p class="lead">
+        DMAX는 "예산을 얼마나 늘려야 하는지"까지 판단하지만, 그 예산을 마련하고 집행하는 일은 하지
+        않습니다. SMPay는 광고 계정에 광고비를 충전하고 결제를 받는 서비스로, 성과에 따라 충전액을
+        조정하는 규칙을 이미 갖고 있습니다. 두 서비스가 이어지면 DMAX의 조정안이 실제 집행까지
+        끊기지 않고 이어질 수 있습니다. 아이디어 단계의 검토이며, 실제 적용은 정해지지 않았습니다.
+      </p>
+
+      <h2>두 서비스는 서로 비어 있는 곳을 메웁니다</h2>
+      <table>
+        <thead>
+          <tr>
+            <th></th>
+            <th>DMAX</th>
+            <th>SMPay</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="nowrap">가진 것</td>
+            <td>여러 매체 성과 데이터, AI 분석, 예산·입찰 조정안</td>
+            <td>광고비 충전과 결제, 성과에 따라 충전액을 조정하는 규칙</td>
+          </tr>
+          <tr>
+            <td class="nowrap">없는 것</td>
+            <td>조정안을 집행할 돈, 광고비 결제 대행 (약관으로 하지 않기로 함)</td>
+            <td>여러 매체를 통합한 성과 데이터와 분석</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        DMAX는 판단은 하지만 돈이 없고, SMPay는 돈을 움직이지만 판단에 쓸 데이터가 한정되어
+        있습니다. 서로의 빈 곳이 상대의 강점입니다.
+      </p>
+
+      <h2>연결하면 조정안이 집행까지 이어집니다</h2>
+      <p>
+        DMAX가 예산 증액을 제안하고 담당자가 승인하면, SMPay가 해당 광고 계정의 충전액을 조정합니다.
+        늘어난 예산으로 집행된 결과는 다시 DMAX가 수집해 다음 판단에 씁니다.
+      </p>
+      <figure>
+        <svg
+          class="diagram"
+          viewBox="0 0 680 300"
+          role="img"
+          aria-label="DMAX 조정안, 담당자 승인, SMPay 충전액 조정, 매체 광고 계정 집행, DMAX 성과 수집이 순환하는 흐름"
+        >
+          <defs>
+            <marker id="arrow4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path class="arrowhead" d="M0 0L10 5L0 10z" />
+            </marker>
+          </defs>
+          <rect class="box" x="20" y="30" width="190" height="84" rx="10" />
+          <text class="name" x="115" y="64" text-anchor="middle">DMAX 조정안</text>
+          <text class="desc" x="115" y="92" text-anchor="middle">예산 증액 제안</text>
+
+          <rect class="box" x="245" y="30" width="190" height="84" rx="10" />
+          <text class="name" x="340" y="64" text-anchor="middle">담당자 승인</text>
+          <text class="desc" x="340" y="92" text-anchor="middle">보류 또는 승인</text>
+
+          <rect class="center" x="470" y="30" width="190" height="84" rx="10" />
+          <text class="name" x="565" y="64" text-anchor="middle">SMPay</text>
+          <text class="desc" x="565" y="92" text-anchor="middle">충전액 조정</text>
+
+          <rect class="box" x="470" y="196" width="190" height="84" rx="10" />
+          <text class="name" x="565" y="230" text-anchor="middle">매체 광고 계정</text>
+          <text class="desc" x="565" y="258" text-anchor="middle">늘어난 예산 집행</text>
+
+          <rect class="box" x="20" y="196" width="190" height="84" rx="10" />
+          <text class="name" x="115" y="230" text-anchor="middle">DMAX 성과 수집</text>
+          <text class="desc" x="115" y="258" text-anchor="middle">결과를 다시 분석</text>
+
+          <path class="arrow" d="M210 72H243" marker-end="url(#arrow4)" />
+          <path class="arrow" d="M435 72H468" marker-end="url(#arrow4)" />
+          <path class="arrow" d="M565 114V194" marker-end="url(#arrow4)" />
+          <path class="arrow" d="M470 238H212" marker-end="url(#arrow4)" />
+          <path class="arrow" d="M115 196V116" marker-end="url(#arrow4)" />
+        </svg>
+      </figure>
+
+      <h2>접점 다섯 가지</h2>
+      <p>DMAX에 도움이 큰 순서입니다. "메우는 빈 곳"은 <a href="gaps.html">3. 부족한 점</a>의 항목입니다.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>접점</th>
+            <th>메우는 빈 곳</th>
+            <th>필요한 연동</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>DMAX의 예산 조정안을 SMPay 충전액 조정으로 실행</td>
+            <td>실행, 돈의 흐름</td>
+            <td>양방향</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>결제 실패 신호를 DMAX 이상 징후 알림에 연결</td>
+            <td>04. 반영이 막혔을 때의 처리</td>
+            <td>SMPay → DMAX</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>광고대행 영업에 광고비 후불·자동 충전을 함께 제공</td>
+            <td>고객 사례, 확장 속도</td>
+            <td>없음</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>DMAX 성과 데이터를 SMPay 이용 심사의 참고 자료로 활용</td>
+            <td>(SMPay 쪽 이점)</td>
+            <td>DMAX → SMPay</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>광고비 부담이 큰 커머스 광고주의 현금 흐름 완화</td>
+            <td>(광고주 쪽 이점)</td>
+            <td>없음</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>1. 예산 조정안을 충전액 조정으로 실행</h3>
+      <p>
+        DMAX가 예산을 직접 바꾸려면 매체 쓰기 권한, 매체 심사, 약관상 책임 범위 정리가 필요합니다.
+        SMPay를 거치면 캠페인 설정은 그대로 두고 <strong>계정에 들어가는 돈</strong>을 조절하는
+        방식으로 예산을 실행할 수 있습니다. DMAX가 내세운 "승인 후 반영"을 매체 쓰기 권한 없이 일부
+        실현하는 길이고, "판단은 DMAX, 돈은 고객"으로 끊겨 있던 구간이 이어집니다.
+      </p>
+
+      <h3>2. 결제 실패 신호를 이상 징후 알림에 연결</h3>
+      <p>
+        카드 결제 실패나 충전 부족은 곧 광고 중단으로 이어집니다. 이 신호를 DMAX의 이상 징후 알림에
+        넣으면, 승인한 조정안이 왜 반영되지 않았는지, 광고가 언제 멈출지를 미리 알릴 수 있습니다.
+        SMPay도 결제 문제를 더 빨리 해결할 수 있습니다.
+      </p>
+
+      <h3>3. 광고대행 영업 무기</h3>
+      <p>
+        드림인사이트의 본업인 광고대행 매출은 2025년에 8% 줄었습니다. 광고주에게 분석 도구(DMAX)와
+        광고비 후불·자동 충전(SMPay)을 함께 제공하면 중소 광고주의 현금 부담이 줄어 수주와 고객 유지에
+        도움이 됩니다. 이렇게 확보한 고객이 DMAX의 외부 사례가 될 수 있습니다.
+      </p>
+
+      <h3>4. 이용 심사의 참고 자료</h3>
+      <p>
+        DMAX의 여러 매체 성과와 커머스 매출 데이터가 있으면 SMPay 이용 심사의 근거가 두꺼워집니다.
+        다만 구글 데이터는 쓸 수 없습니다(아래 제약 사항).
+      </p>
+
+      <h3>5. 커머스 광고주의 현금 흐름 완화</h3>
+      <p>
+        광고비를 후불로 하면 현금 흐름이 평탄해집니다. 하지만 광고 효율이 나쁘면 손실을 뒤로 미루는
+        것뿐이므로, ROAS 기준을 엄격하게 거는 조건에서만 의미가 있습니다.
+      </p>
+
+      <h2>제약 사항</h2>
+      <ul>
+        <li>
+          <strong>매체 범위:</strong> 드림인사이트 광고대행 매출에서 검색광고는 5~9%입니다(2026년 1~3분기
+          누적 13.2억 원). 큰 비중은 온라인 DA(같은 기간 51.0억 원)입니다. SMPay가 지원하는 매체가
+          좁다면 1·3번의 효과도 그 매체 매출 안에서만 나옵니다.
+        </li>
+        <li>
+          <strong>데이터 정책:</strong> Google API 정책상 구글에서 받은 데이터는 신용평가에 쓸 수
+          없습니다. 4번에는 구글 외 데이터만 쓸 수 있고, 광고주 동의가 따로 필요합니다. 메타 데이터는
+          앱 심사 승인 범위 안에서만 쓸 수 있습니다.
+        </li>
+        <li>
+          <strong>DMAX 개발 단계:</strong> 지금은 조회 중심의 무료 베타입니다. 1·2번은 DMAX에 외부
+          연동 API가 생겨야 가능합니다.
+        </li>
+        <li>
+          <strong>경영권 변경:</strong> 2026년 12월 30일 임시주주총회에서 새 경영진을 선임합니다.
+          협의는 새 경영진이 DMAX의 방향을 정한 뒤가 적절합니다.
+        </li>
+      </ul>
+
+      <h2>단계안</h2>
+      <ol>
+        <li>
+          <strong>연동 없이 시작:</strong> 광고주 몇 곳에 SMPay를 그대로 적용해 수주·고객 유지 효과를
+          본다 (3번).
+        </li>
+        <li>
+          <strong>단방향 연결:</strong> SMPay가 충전·결제 이력과 결제 실패 신호를 DMAX에 제공한다
+          (2번). DMAX 리포트에서 쓴 돈과 성과를 한 화면에 볼 수 있다.
+        </li>
+        <li>
+          <strong>양방향 연결:</strong> DMAX의 증액 조정안을 승인하면 SMPay 충전액이 바뀐다 (1번). 그
+          전에 승인 주체와 책임 범위를 약관으로 정한다.
+        </li>
+      </ol>
+
+      <h2>확인이 필요한 것</h2>
+      <ul>
+        <li>SMPay가 지원하는 매체를 넓힐 계획이 있는가</li>
+        <li>새 경영진이 DMAX를 계속 키울 것인가</li>
+        <li>DMAX가 외부 연동 API를 열 계획이 있는가</li>
+      </ul>
+
+      <h2>출처</h2>
+      <ul class="sources">
+        <li><a href="https://ad-max.ai/">DMAX AI 서비스 사이트</a></li>
+        <li>DMAX AI 이용약관 v1.0.8 (개정 2026-10-16): 제13조⑤, 제17조</li>
+        <li>
+          <a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001287">드림인사이트 2025 사업보고서 (DART)</a>,
+          2026년 3분기 보고서
+        </li>
+      </ul>
+    </main>
+
+    <footer class="site-footer">
+      <div class="inner">
+        DMAX AI는 (주)드림인사이트의 제품입니다. 이 사이트는 드림인사이트와 관계없는 개인
+        분석 페이지입니다.
+      </div>
+    </footer>
+  </body>
+</html>
