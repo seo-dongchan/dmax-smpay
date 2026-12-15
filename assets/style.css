@@ -202,6 +202,14 @@ figure svg {
   height: auto;
 }
 
+.screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
 figcaption {
   margin-top: 8px;
   font-size: 13px;
