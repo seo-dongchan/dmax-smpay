@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>기능 | DMAX 알아보기</title>
+    <meta name="description" content="DMAX AI의 기능을 하나씩 정리한 페이지" />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="inner">
+        <a class="site-title" href="./">DMAX 알아보기</a>
+        <nav class="site-nav" aria-label="목차">
+          <a href="./">1. DMAX란?</a>
+          <a href="features.html" aria-current="page">2. 기능</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <p class="eyebrow">2. 기능</p>
+      <h1>DMAX의 기능을 서비스 사이트에 소개된 순서대로 하나씩 살펴봅니다</h1>
+
+      <p class="lead">
+        DMAX는 광고 운영 과정을 데이터 통합, AI 분석, 마케팅 실행, 성과 최적화로 나눠 기능을
+        소개합니다. 이 페이지는 각 기능이 무엇을 하는지, 어떤 화면에서 쓰는지 정리합니다.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>기능</th>
+            <th>한 줄 요약</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>01</td>
+            <td><a href="#data-integration">데이터 통합</a></td>
+            <td>여러 매체의 성과 데이터를 하나의 기준으로 모은다</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <section id="data-integration">
+        <h2>01. 데이터 통합</h2>
+        <p>
+          여러 광고 매체의 성과 데이터를 같은 지표 이름과 집계 기준으로 정리해 한 화면에
+          모으는 기능입니다. DMAX의 다른 기능(AI 분석, 이상 징후 탐지, 리포트)은 모두 이렇게
+          모인 데이터 위에서 동작합니다.
+        </p>
+        <blockquote>
+          흩어진 데이터를 하나의 기준으로 모읍니다. 매체마다 다른 지표 이름과 집계 기준을
+          정리해 한 화면에 올립니다. 원하는 지표로 대시보드를 구성하면 매체 간 성과를 바로
+          견줄 수 있습니다.
+          <cite>서비스 사이트 01 Data Integration</cite>
+        </blockquote>
+
+        <!-- 대시보드 화면 캡처 자리: assets/images/ 에 추가 후 figure.screenshot 로 넣는다 -->
+
+        <h3>왜 필요한가</h3>
+        <p>
+          같은 "전환"이라도 매체마다 부르는 이름과 세는 기준이 다릅니다. 담당자는 매체별
+          관리 화면에서 데이터를 내려받아 엑셀에서 이름을 맞추고 합쳐야 비로소 매체끼리
+          비교할 수 있습니다. 데이터 통합은 이 작업을 자동으로 대신합니다.
+        </p>
+
+        <h3>무엇을 하나</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>하위 기능</th>
+              <th>하는 일</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>매체 연결</td>
+              <td>
+                매체가 제공하는 공식 인증(OAuth, 매체별 API 인증)으로 광고 계정을 연결합니다.
+                비밀번호는 저장하지 않고 발급된 토큰으로 통신합니다.
+              </td>
+            </tr>
+            <tr>
+              <td>데이터 자동 수집</td>
+              <td>연결된 계정에서 노출, 클릭, 비용, 전환 같은 성과 데이터를 자동으로 가져옵니다.</td>
+            </tr>
+            <tr>
+              <td>지표 기준 통일</td>
+              <td>매체마다 다른 지표 이름과 집계 기준을 하나의 기준으로 맞춥니다.</td>
+            </tr>
+            <tr>
+              <td>통합 대시보드</td>
+              <td>원하는 지표로 대시보드를 구성해 매체 간 성과를 한 화면에서 비교합니다.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>어떤 화면에서 쓰나</h3>
+        <ul>
+          <li>
+            <strong>대시보드 목록 → 보드:</strong> 보드마다 탭(예: 매체 종합, 일별 추이)을 두고,
+            탭 안에 블록을 배치합니다. "블록 편집하기"로 구성을 바꿀 수 있습니다.
+          </li>
+          <li>
+            <strong>블록:</strong> 매체별 성과 표(매체 × 비용·노출·클릭·전환·ROAS)와 일별 추이
+            그래프가 대표적입니다. 블록마다 다운로드와 설정 버튼이 있습니다.
+          </li>
+          <li>
+            <strong>보드 상단:</strong> 기간과 매체 선택, 데이터 재확인, 리포트 다운로드, 이상
+            탐지 설정.
+          </li>
+        </ul>
+
+        <h3>기대 효과</h3>
+        <p>
+          서비스 사이트는 지표 확인에 걸리던 시간이 <strong>30분에서 즉시</strong>로 줄어든다고
+          소개합니다(드림인사이트 운영팀 내부 측정).
+        </p>
+
+        <h3>연동 매체</h3>
+        <p>
+          서비스 사이트에는 네이버 검색광고, 네이버 GFA, 구글 애즈, 메타, 카카오모먼트, 틱톡,
+          카페24, 당근, 구글 스프레드시트, GA4가 연동 대상으로 표시되어 있습니다. 이용약관
+          기준으로 현재 제공하는 매체는 네이버, Google Ads, Meta이며, Google Ads와 Meta는 각
+          매체의 앱 심사가 끝나야 실제로 켜집니다. 카카오 등은 향후 추가 매체로 분류되어
+          있습니다.
+        </p>
+      </section>
+
+      <h2>출처</h2>
+      <ul class="sources">
+        <li><a href="https://ad-max.ai/">DMAX AI 서비스 사이트</a> (기능 소개 섹션)</li>
+        <li>
+          <a href="https://ad-max.ai/agreement/service-info">D-MAX AI 서비스 소개 및 데이터 연동 안내 v1.0.0</a>
+          (인증 방식, 데이터 범위)
+        </li>
+        <li>DMAX AI 이용약관 v1.0.8 (개정 2026-10-16): 제13조 서비스의 내용</li>
+      </ul>
+    </main>
+
+    <footer class="site-footer">
+      <div class="inner">
+        DMAX AI는 (주)드림인사이트의 제품입니다. 이 사이트는 드림인사이트와 관계없는 개인
+        분석 페이지입니다.
+      </div>
+    </footer>
+  </body>
+</html>
