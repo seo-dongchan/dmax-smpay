@@ -10,11 +10,13 @@
 | --- | --- | --- |
 | 1 | [DMAX란?](index.html) | 작성 |
 | 2 | [기능](features.html) | 01 데이터 통합, 02 AI 분석, 03 마케팅 실행, 04 성과 최적화 작성 |
+| 3 | [부족한 점](gaps.html) | 작성 |
 
 ## 구조
 
 - `index.html` — 1. DMAX란?
 - `features.html` — 2. 기능
+- `gaps.html` — 3. 부족한 점
 - `assets/style.css` — 공용 스타일 (라이트·다크 모드)
 - `archive/` — 이전에 쓴 분석 메모 (역기획 소개서, 강점·부족한 점, SMPay 접목 아이디어). 사이트에는 연결하지 않음
 
